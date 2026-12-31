@@ -14,7 +14,7 @@ Join the community: https://discord.gg/JjTCXJxewa
 
 Browse Mallow's mystical artwork, news report artwork, and cyber and hacker artwork: [Mallow Artwork Gallery](artwork-gallery/index.html)
 
-Artwork is available through Payhip checkout in the gallery: single image £2.50, special image £4.00, or a bundle of up to 12 selected images for £15.00. Payhip delivers downloads automatically after checkout. Buying artwork never buys a verdict, silence or early access to Mallows reports.
+Artwork is available through Payhip checkout in the gallery: single image £2.50 or a bundle of up to 12 selected images for £15.00. Payhip delivers downloads automatically after checkout. Special canvas prints are coming later, printed and shipped by a print company; special buy is disabled for now. Buying artwork never buys a verdict, silence or early access to Mallows reports.
 
 ## Verdict system
 
