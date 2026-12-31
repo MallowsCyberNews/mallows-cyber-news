@@ -10,6 +10,12 @@ Mallows Cyber News is a news group, not a hacking group. It is beginner friendly
 
 Join the community: https://discord.gg/JjTCXJxewa
 
+## Mallow artwork gallery
+
+Browse Mallow's mystical artwork, news report artwork, and cyber and hacker artwork: [Mallow Artwork Gallery](artwork-gallery/index.html)
+
+Artwork available through PayPal Buy Now buttons in the gallery for now. Payhip automatic delivery chosen, shop link pending. Buying artwork never buys a verdict, silence or early access to Mallows reports.
+
 ## Verdict system
 
 Reports are assessed using these verdicts:
