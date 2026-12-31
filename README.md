@@ -42,3 +42,11 @@ Planned public tools and resources include:
 - No leaked data
 - No hacking services
 - Evidence and sources required
+
+## Muse invite
+
+Take a look at Muse, your personal AI agent. Redeem my code in Settings within 48 hours of joining and we will both get 1 billion Muse tokens.
+
+Code: **7PQINS**
+
+https://muse.ai/join
